@@ -21,7 +21,7 @@ inflection==0.5.1
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 kombu==5.5.4
-Pillow==13.1.0
+Pillow==13.0.0
 boto3==1.44.11
 botocore==1.44.11
 jmespath==1.1.0
